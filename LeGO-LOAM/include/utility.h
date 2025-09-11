@@ -51,8 +51,8 @@ using namespace std;
 
 typedef pcl::PointXYZI  PointType;
 
-// extern const string pointCloudTopic = "/velodyne_points";
-extern const string pointCloudTopic = "/kitti/velo/pointcloud";
+extern const string pointCloudTopic = "/velodyne_points";
+// extern const string pointCloudTopic = "/kitti/velo/pointcloud";
 extern const string imuTopic = "/imu/data";
 
 // Save pcd
